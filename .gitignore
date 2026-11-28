@@ -1,0 +1,19 @@
+# Never publish game files, dumps, saves or local settings
+*.3ds
+*.cia
+*.cci
+*.cxi
+*.app
+*.nds
+*.bin
+*.lz
+*.sav
+*.tar
+romfs/
+exefs/
+saves/
+fe14_dump*
+fe14_editor_settings.json
+__pycache__/
+*.pyc
+dist/

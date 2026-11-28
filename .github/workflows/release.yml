@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check files match the tested build
+        run: python3 .github/scripts/check_release.py
+
+      - name: Build download
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          PKG="dist/FE14-Fates-Mods-${TAG}"
+          mkdir -p "${PKG}/load/mods/000400000017A800/exefs" "${PKG}/FE14 Live Editor"
+          cp patch/code.ips "${PKG}/load/mods/000400000017A800/exefs/code.ips"
+          cp editor/fe14_editor.py "editor/Start FE14 Editor.bat" "${PKG}/FE14 Live Editor/"
+          cp README.md CHANGELOG.md LICENSE "${PKG}/"
+          (cd dist && zip -r "FE14-Fates-Mods-${TAG}.zip" "FE14-Fates-Mods-${TAG}")
+          # release notes = this version's section of the changelog
+          awk -v t="## ${TAG}" '$0==t{f=1;next} /^## /{f=0} f' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "Release ${TAG}" > notes.md
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${GITHUB_REF_NAME}" "dist/FE14-Fates-Mods-${GITHUB_REF_NAME}.zip" --title "${GITHUB_REF_NAME}" --notes-file notes.md

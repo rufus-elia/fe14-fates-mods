@@ -1,0 +1,4 @@
+# Store these exactly as tested (no line-ending conversion)
+*.bat -text
+*.py -text
+*.ips binary
