@@ -11,8 +11,8 @@ Gameplay patch and a live in-game editor for **Fire Emblem Fates Special Edition
 ### Gameplay patch (`code.ips`)
 | Change | Details |
 |---|---|
-| **+10 to every stat on level-up** | Flat +10 to every stat for your units, instead of the random growth roll. Never goes past a cap. Enemies and other armies level up normally. |
-| **Stat caps of 200** | Str, Mag, Skl, Spd, Lck, Def and Res cap at 200 for your units. HP keeps its normal cap (the game stores current HP in a way that can't go above 127). Enemy caps are unchanged. |
+| **+10 to every stat on level-up** | Flat +10 to every stat for your units, instead of the random growth roll (each stat's bonus can be set separately, 0–255). Never goes past a cap. Enemies and other armies level up normally. |
+| **Stat caps of 200** | Str, Mag, Skl, Spd, Lck, Def and Res cap at 200 for your units (each stat's cap can be set separately, 1–223). HP keeps its normal cap (the game stores current HP in a way that can't go above 127). Enemy caps are unchanged. |
 | **EXP ×10** | Still at most one level per action, and no EXP at max level (game rules). |
 | **Weapon rank EXP ×10** | Only for weapon EXP earned in battle (and the castle); new recruits keep their normal starting ranks. Still stops at the class's rank limit. |
 | **Support points ×10** | The game's own +1 runs ten times, so supports still unlock one conversation at a time. |
@@ -28,7 +28,8 @@ A small program that runs next to Azahar and opens an editor page in your browse
 - **Items:** add, replace, remove and refill the 5 item slots. Equipped items and forged weapons are locked; personal and enemy-only weapons aren't offered.
 - **Convoy:** set how many copies are in each stack (up to 250), add new items (they stack like the game does), remove stacks.
 - **Gold:** 0–999,999.
-- **Mod settings:** switch each patch feature on or off and set the numbers (level-up bonus, EXP / weapon EXP / support multipliers, cap value and which stats it applies to, editor link). Saving writes `code.ips` into Azahar's mods folder (the previous file is kept as `code.ips.bak`); restart the game to apply.
+- **My Castle:** foods (Beans, Meat, Fish…) and ores (Crystal, Pearl, Amber…), 0–99 each, the game's own maximum.
+- **Mod settings:** switch each patch feature on or off and set the numbers (a separate level-up bonus for each stat, EXP / weapon EXP / support multipliers, a separate cap for each stat and which stats use it, editor link). Saving writes `code.ips` into Azahar's mods folder (the previous file is kept as `code.ips.bak`); restart the game to apply.
 - **Right-stick refresh:** put the cursor on one of your units that has already acted and click the right stick (or press **F1**). That unit, and its pair-up partner, can act again, like Azura's Sing.
 
 Only your own units can be edited. Every change is read back from the game, so the editor tells you if something didn't apply. Nothing is written to your save until you save in the game.
