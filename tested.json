@@ -1,8 +1,8 @@
 {
   "note": "SHA-256 of the exact files that passed testing. Publish.bat and the release workflow refuse anything else.",
   "files": {
-    "patch/code.ips": "3f9dc7f00eba6a8cc525544baae896112304e1ef507f80b99c434fe6abeb9f16",
-    "editor/fe14_editor.py": "e6ff047e5732a1e169d98b01daa6c2501501c89b6c13e1cd5ca1383f156c63e4",
+    "patch/code.ips": "a2fcf07cea2dbab1fa7a4b408ea69cfdc3ee86584abed97128cafeb0eb2a9b1b",
+    "editor/fe14_editor.py": "07da3f84cc6aab67dbdaca5703dcd72b8762a0a6ec5680c945e2869f53524e9b",
     "editor/Start FE14 Editor.bat": "7095e2af7e03c5135dd2620146382e1f5ec566d7c65fe52ffe5bae84b64e265a"
   }
 }

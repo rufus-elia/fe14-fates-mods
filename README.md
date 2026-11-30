@@ -16,6 +16,7 @@ Gameplay patch and a live in-game editor for **Fire Emblem Fates Special Edition
 | **EXP ×10** | Still at most one level per action, and no EXP at max level (game rules). |
 | **Weapon rank EXP ×10** | Only for weapon EXP earned in battle (and the castle); new recruits keep their normal starting ranks. Still stops at the class's rank limit. |
 | **Support points ×10** | The game's own +1 runs ten times, so supports still unlock one conversation at a time. |
+| **Personal weapons for everyone** | Corrin's Yato (all forms) and Ganglari, Ryoma's Raijinto, Xander's Siegfried, Takumi's Fujin Yumi, Leo's Brynhildr and Ophelia's Missiletainn can be used by anyone whose class uses that weapon kind (Katana and Sword share a rank). The weapon rank and kind rules stay, and carry bonuses / effects work for the new user too. Each owner can be switched separately. The in-game description still says "Ryoma only" etc. |
 | **Live editor link** | Lets the editor change the running game (see below). Does nothing on its own. |
 
 Damage, items, classes and everything else are unchanged. All of this is the default; with the editor's **Mod** tab you can switch each change on or off and pick your own numbers.
@@ -25,11 +26,11 @@ With stats far above the normal caps, the battle forecast shows damage as 99 at 
 ### Live editor (`FE14 Live Editor`)
 A small program that runs next to Azahar and opens an editor page in your browser:
 - **Units:** stats, level, EXP and current HP, kept within the game's limits (caps incl. Corrin's boon/bane and children's inherited caps, class max level incl. Eternal Seals, EXP 0–99).
-- **Items:** add, replace, remove and refill the 5 item slots. Equipped items and forged weapons are locked; personal and enemy-only weapons aren't offered.
-- **Convoy:** set how many copies are in each stack (up to 250), add new items (they stack like the game does), remove stacks.
+- **Items:** add, replace, remove and refill the 5 item slots, and forge weapons +0 to +7 (the smithy's limit; only weapons the smithy can forge, with the game's own Mt / Hit / Crit bonuses). Equipped items and forged weapons are locked; enemy-only weapons aren't offered, and personal weapons only when the patch opens them up.
+- **Convoy:** set how many copies are in each stack (up to 250), add new items (they stack like the game does), remove stacks, forge weapon stacks.
 - **Gold:** 0–999,999.
 - **My Castle:** foods (Beans, Meat, Fish…) and ores (Crystal, Pearl, Amber…), 0–99 each, the game's own maximum.
-- **Mod settings:** switch each patch feature on or off and set the numbers (a separate level-up bonus for each stat, EXP / weapon EXP / support multipliers, a separate cap for each stat and which stats use it, editor link). Saving writes `code.ips` into Azahar's mods folder (the previous file is kept as `code.ips.bak`); restart the game to apply.
+- **Mod settings:** switch each patch feature on or off and set the numbers (a separate level-up bonus for each stat, EXP / weapon EXP / support multipliers, a separate cap for each stat and which stats use it, whose personal weapons are open to everyone, editor link). Saving writes `code.ips` into Azahar's mods folder (the previous file is kept as `code.ips.bak`); restart the game to apply.
 - **Right-stick refresh:** put the cursor on one of your units that has already acted and click the right stick (or press **F1**). That unit, and its pair-up partner, can act again, like Azura's Sing.
 
 Only your own units can be edited. Every change is read back from the game, so the editor tells you if something didn't apply. Nothing is written to your save until you save in the game.
